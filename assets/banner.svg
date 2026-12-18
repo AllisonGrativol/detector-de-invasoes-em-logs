@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Detector de Invasões em Logs — MVP funcional">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a0b12"/>
+      <stop offset="0.6" stop-color="#3b0f1e"/>
+      <stop offset="1" stop-color="#7f1d2d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" fill="url(#fundo)"/>
+  <!-- linhas de log com alerta -->
+  <g font-family="Consolas, Menlo, monospace" font-size="16">
+    <rect x="845" y="45" width="300" height="230" rx="14" fill="#12060c" stroke="#fb7185" stroke-width="2" opacity="0.95"/>
+    <text x="868" y="85" fill="#fda4af">Failed password root</text>
+    <text x="868" y="115" fill="#fda4af">Failed password root</text>
+    <text x="868" y="145" fill="#fda4af">Failed password root</text>
+    <text x="868" y="175" fill="#fbbf24">Accepted root 03:02 ⚠</text>
+    <text x="868" y="205" fill="#93c5fd">GET /.env 404</text>
+    <text x="868" y="235" fill="#93c5fd">GET /wp-admin 404</text>
+  </g>
+  <circle cx="845" cy="275" r="26" fill="none" stroke="#fbbf24" stroke-width="6"/>
+  <line x1="863" y1="293" x2="892" y2="312" stroke="#fbbf24" stroke-width="8" stroke-linecap="round"/>
+  <text x="70" y="112" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="46" font-weight="700" fill="#ffffff">Detector de Invasões em Logs</text>
+  <text x="72" y="162" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="25" fill="#fecdd3">Força bruta, login root e varredura web nos seus logs</text>
+  <text x="72" y="200" font-family="Consolas, Menlo, monospace" font-size="20" fill="#fda4af">python3 src/main.py --exemplo</text>
+  <g>
+    <rect x="72" y="228" width="215" height="40" rx="20" fill="#be123c"/>
+    <circle cx="98" cy="248" r="7" fill="#ffffff"/>
+    <text x="114" y="255" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#ffffff">MVP FUNCIONAL</text>
+  </g>
+  <text x="308" y="255" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="19" fill="#fecdd3">10 testes passando · Python · sem dependências</text>
+<g aria-label="logotipo"><rect x="1088" y="18" width="94" height="94" rx="24" fill="#b91c1c" stroke="#ffffff" stroke-opacity="0.5" stroke-width="2"/><text x="1135" y="82" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="700" fill="#ffffff">◎</text></g>
+</svg>
